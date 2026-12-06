@@ -29,7 +29,7 @@ has_children: true
    Graduate and undergraduate courses exploring the intersection of quantum computing and machine learning.
 
 4. **CCEN 356: Computer Networks**  
-   *Fall 2023, Spring 2024*  
+   *Fall 2023, [Spring 2024](files/teaching/CCEN356_Computer_Networks_Syllabus.pdf)*  
    Undergraduate course covering networking fundamentals and protocols.
 
 5. **COSC 202: Data Science and AI**  
