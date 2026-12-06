@@ -12,13 +12,13 @@
 #   semantic-task-oriented, quantum-networks, llm-networks, network-optimization-ai
 #   network-optimization-nfv (past project)
 
-- id: 66
+- id: 63
   title: "Calibrated CSI-Interval-Aware DDQN for Secure Relay Selection in Vehicular IoT Networks"
   authors: "E. M. Ghourab, O. Alhussein, and D. Mi"
   venue: "in Proc. IEEE World Forum on Internet of Things (WF-IoT), 2026. Best Paper Award."
   projects: [network-optimization-ai]
 
-- id: 65
+- id: 62
   title: "Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models"
   authors: "O. Erak, F. Fang, and O. Alhussein"
   venue: "CoRR abs/2612.00256, 2026."
@@ -27,7 +27,7 @@
       url: "https://arxiv.org/abs/2612.00256"
   projects: [semantic-task-oriented]
 
-- id: 64
+- id: 61
   title: "Uncertainty Signals for Network Intent Translation: Risk Ranking and Ambiguity Localization"
   authors: "A. A. Alsamarneh and O. Alhussein"
   venue: "in Proc. IEEE GLOBECOM Workshops, 2026."
@@ -36,7 +36,7 @@
       url: "https://arxiv.org/abs/2609.04486"
   projects: [llm-networks]
 
-- id: 63
+- id: 60
   title: "Index-Free Dynamic Edge Retrieval with Energy-Tail-Aware Partial Scans"
   authors: "M. A. Rasyidi and O. Alhussein"
   venue: "in Proc. IEEE World Forum on Internet of Things (WF-IoT), 2026."
@@ -45,29 +45,32 @@
       url: "https://arxiv.org/abs/2609.01820"
   projects: []
 
-- id: 62
+- id: 59
   title: "Predictive MTD-DDQN for Physical-Layer Security in Cooperative Vehicular Networks under Outdated CSI"
   authors: "E. M. Ghourab, S. Naser, O. Alhussein, D. Mi, M. Al-Qutayri, and S. Muhaidat"
   venue: "IEEE Transactions on Vehicular Technology, 2026."
   projects: [network-optimization-ai]
 
-- id: 61
-  title: "Max-Min Fairness in SIM-Assisted RSMA Networks with Hybrid Beamforming"
-  authors: "A. Quran, S. Naser, M. Tariq, O. Alhussein, and S. Muhaidat"
-  venue: "IEEE Transactions on Vehicular Technology, 2026."
-  projects: []
+# Hidden 2026-12-06 at Omar's request (not for the current applications). To restore: uncomment and renumber.
+# - id: 0
+#   title: "Max-Min Fairness in SIM-Assisted RSMA Networks with Hybrid Beamforming"
+#   authors: "A. Quran, S. Naser, M. Tariq, O. Alhussein, and S. Muhaidat"
+#   venue: "IEEE Transactions on Vehicular Technology, 2026."
+#   projects: []
 
-- id: 60
-  title: "Robust Max-Min Fairness in SIM-Aided MISO System with Hardware Impairment"
-  authors: "A. Quran, S. Naser, O. Alhussein, A. Shami, and S. Muhaidat"
-  venue: "IEEE Wireless Communications Letters, 2026."
-  projects: []
+# Hidden 2026-12-06 at Omar's request (not for the current applications). To restore: uncomment and renumber.
+# - id: 0
+#   title: "Robust Max-Min Fairness in SIM-Aided MISO System with Hardware Impairment"
+#   authors: "A. Quran, S. Naser, O. Alhussein, A. Shami, and S. Muhaidat"
+#   venue: "IEEE Wireless Communications Letters, 2026."
+#   projects: []
 
-- id: 59
-  title: "Digital Watermarking for Virtual Physically Unclonable Function Data Concealment and Authentication"
-  authors: "R. Khan, H. Saleh, B. Mefgouda, O. Alhussein, and S. Muhaidat"
-  venue: "Scientific Reports, vol. 16, no. 1, Art. no. 10472, 2026."
-  projects: []
+# Hidden 2026-12-06 at Omar's request (not for the current applications). To restore: uncomment and renumber.
+# - id: 0
+#   title: "Digital Watermarking for Virtual Physically Unclonable Function Data Concealment and Authentication"
+#   authors: "R. Khan, H. Saleh, B. Mefgouda, O. Alhussein, and S. Muhaidat"
+#   venue: "Scientific Reports, vol. 16, no. 1, Art. no. 10472, 2026."
+#   projects: []
 
 - id: 58
   title: "Towards Multi-Modal and Cross-Modal Integration in LiFi-Based Sensing"
