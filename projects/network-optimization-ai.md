@@ -1,6 +1,6 @@
 ---
 layout: default
-title: AI for Network Optimization
+title: Learning-Based Network Optimization
 parent: Projects
 nav_order: 4
 project_id: network-optimization-ai
@@ -15,6 +15,6 @@ project_id: network-optimization-ai
   gtag('config', 'G-E09K8XMPK5');
 </script>
 
-# AI for Network Optimization
+# Learning-Based Network Optimization
 
 {% include project_page.html %}

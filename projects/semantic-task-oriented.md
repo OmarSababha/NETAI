@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Semantic and Task-Oriented Networks
+title: Semantic and Goal-Oriented Communication
 parent: Projects
-nav_order: 1
+nav_order: 3
 project_id: semantic-task-oriented
 ---
 <!-- Google tag (gtag.js) -->
@@ -15,6 +15,6 @@ project_id: semantic-task-oriented
   gtag('config', 'G-E09K8XMPK5');
 </script>
 
-# Semantic and Task-Oriented Networks
+# Semantic and Goal-Oriented Communication
 
 {% include project_page.html %}

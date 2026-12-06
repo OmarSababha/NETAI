@@ -30,10 +30,10 @@ nav_order: 1
 **Not accepting PhD applications at the moment.**
 
 ##  Research Interests
-- Network intelligence
-- Task-oriented and semantic communications
-- Quantum ML and optimization for networking
-- Quantum-enabled networks
+- Quantum and quantum-inspired learning and optimization for networks
+- Agentic and multi-agent AI for network operation
+- Semantic and goal-oriented communication
+- Learning-based network optimization
 
 ## Current Projects
 
@@ -54,7 +54,10 @@ nav_order: 1
 <p><a href="{{ '/projects.html' | relative_url }}">See all projects &rarr;</a></p>
 
 ## News
-- **Oct 2026**: Dr. Omar Alhussein and Dr. Mahdi Chehimi will deliver a tutorial on *Quantum Machine Learning for IoT Networks: Foundations, Models, and Applications* at the [IEEE 12th World Forum on Internet of Things (WF-IoT 2026)](https://wfiot2026.iot.ieee.org/), held in Abu Dhabi, UAE, 26–29 October 2026.
+- **Nov 2026**: Our proposal *Distributed Quantum-Inspired Algorithms and Near-Term Quantum Annealing for Scalable 6G-and-Beyond Network Intelligence* was awarded a three-year Khalifa University Research and Innovation Grant (2026–2029), with Dr. Omar Alhussein as principal investigator.
+- **Nov 2026**: Omar Erak received the *Elite Young Researcher Award* from Khalifa University. Congratulations, Omar!
+- **Oct 2026**: Our paper *Calibrated CSI-Interval-Aware DDQN for Secure Relay Selection in Vehicular IoT Networks*, by Dr. Essra Ghourab, Dr. Omar Alhussein, and Dr. De Mi (Birmingham City University), received the **Best Paper Award** at the [2026 IEEE World Forum on Internet of Things (WF-IoT 2026)](https://wfiot2026.iot.ieee.org/), presented at the closing ceremony in Abu Dhabi on 29 October 2026.
+- **Oct 2026**: Dr. Omar Alhussein and Dr. Mahdi Chehimi delivered a tutorial on *Quantum Machine Learning for IoT Networks: Foundations, Models, and Applications* at the [IEEE 12th World Forum on Internet of Things (WF-IoT 2026)](https://wfiot2026.iot.ieee.org/), held in Abu Dhabi, UAE, 26–29 October 2026.
 - **Jul 2026**: Invited talk at the University of Calgary — *Networks That Ask for Help: Uncertainty, Guidance, and Trust on the Road to AI-Native 6G* — delivered at the Electrical and Software Engineering research seminar on 13 July 2026, hosted by Prof. Qiang (John) Ye. [Seminar brochure](files/news/calgary_ese_seminar_jul2026.pdf)
 - **Jul 2026**: Invited talk at Western University — *Networks That Ask for Help: Uncertainty, Guidance, and Trust on the Road to AI-Native 6G* — delivered at Western Engineering and co-sponsored by Western's Optimized Computing and Communications (OC2) Lab. [Event details](https://events.vtools.ieee.org/m/566849)
 - **Jun 2026**: Research leave at Western University, Canada, from 20 June to 20 July 2026, hosted by Prof. [Abdallah Shami](https://www.eng.uwo.ca/electrical/faculty/shami_a/). Thanks for the hospitality and the collaborations that came out of it.

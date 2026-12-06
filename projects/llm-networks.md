@@ -1,8 +1,8 @@
 ---
 layout: default
-title: LLM for Networks
+title: Agentic and Multi-Agent AI for Networks
 parent: Projects
-nav_order: 3
+nav_order: 2
 project_id: llm-networks
 ---
 <!-- Google tag (gtag.js) -->
@@ -15,6 +15,6 @@ project_id: llm-networks
   gtag('config', 'G-E09K8XMPK5');
 </script>
 
-# LLM for Networks
+# Agentic and Multi-Agent AI for Networks
 
 {% include project_page.html %}

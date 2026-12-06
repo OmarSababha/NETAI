@@ -4,18 +4,68 @@
 # `id` is the tag used in publications.yml and team.yml.
 # Order in this file controls the order of cards on the Projects page.
 
+- id: quantum-networks
+  title: Quantum and Quantum-Inspired Learning and Optimization for Networks
+  url: projects/quantum-networks.html
+  # image: images/QIN_Year.png
+  blurb: >-
+    Distributed quantum-inspired algorithms and near-term quantum annealing for network
+    optimization, quantum machine learning for forecasting and prediction, and an emerging
+    interest in quantum networks.
+  description: |
+    Network optimization problems are inherently combinatorial and high-dimensional, spanning
+    resource allocation, routing, scheduling, and security. This project asks where quantum and
+    quantum-inspired computing genuinely help, and how to use them in a distributed way that
+    remains useful on today's classical hardware while preparing for quantum hardware. For
+    instance, in our work on segment-routing traffic engineering, we cast routing as a quadratic
+    unconstrained binary optimization (QUBO) problem whose link-capacity constraints are discovered
+    progressively, keeping the formulation compact enough for annealers and quantum-inspired
+    solvers. Related work applies Grover adaptive search to maximum-likelihood detection in
+    RIS-assisted systems.
+
+    In parallel, we study quantum machine learning for forecasting and prediction problems in
+    networks, with attention to where hybrid quantum–classical models offer a measurable benefit
+    once the cost of loading classical data is counted. We are also interested in quantum networks
+    themselves, where quantum-inspired tools such as tensor-network methods can help model and
+    improve entanglement distribution, and where familiar networking principles such as
+    aggregation can keep control-plane state manageable. The project is supported by a three-year
+    KU Research and Innovation Grant (2026–2029).
+
+- id: llm-networks
+  title: Agentic and Multi-Agent AI for Networks
+  url: projects/llm-networks.html
+  image: images/overall_routing_framework.png
+  blurb: >-
+    Trustworthy AI agents for network operation on a live open-source 5G core, LLM-aided
+    analytics and search, and the design and verification of protocols for embodied agent teams.
+  description: |
+    Networks are increasingly operated with the help of AI agents that read telemetry, call
+    tools, and act on the network. This project asks how such agents can be made useful,
+    cost-aware, and trustworthy, properties that only show up when agents are measured on a
+    running system and not only in simulation. Following this view, we built an open-source 5G
+    standalone core (based on Free5GC) with an enhanced Network Data Analytics Function (NWDAF)
+    for event-driven analytics, which serves as our testbed. On top of it, we study
+    language-model-enabled analytics, uncertainty signals that let a network ask for help when it
+    is unsure, and LLM-aided A* search, which reduces exploration while remaining more reliable
+    than relying on (fine-tuned) language models alone.
+
+    A newer thread extends this to teams of embodied agents, such as robots, where language
+    models help design communication protocols and formal methods check, before execution, that
+    each agent receives the information its actions require.
+
 - id: semantic-task-oriented
-  title: Semantic and Task-Oriented Networks
+  title: Semantic and Goal-Oriented Communication
   url: projects/semantic-task-oriented.html
   image: images/splitNNzoomed.jpg
   blurb: >-
-    Rethinking transmission around the task, not the bits: split inference,
-    information-bottleneck training, efficient semantic communication systems, and topology-aware semantic systems.
+    Moving beyond Shannon's bit-centric model: information-bottleneck learning, privacy-aware
+    task-oriented communication, token coarsening for wireless foundation models, and
+    topology-preserving coding.
   description: |
     In 1949, Shannon and Weaver categorized the problem of communications into three levels,
     namely (i) the technical: transmission of symbols; (ii) the semantic: transmission of meaning;
     and (iii) the effectiveness: effect of semantic information exchange. While Shannon’s communication
-    model considers the technical aspect only. There is a growing interest in re-examining this fundamental
+    model considers the technical aspect only, there is a growing interest in re-examining this fundamental
     consideration and incorporating semantics into the 6G fabric. In Shannon’s communications theory,
     a bit is the smallest unit of “information”. In this project, we are interested in exploring how
     theoretical and practical advances in machine learning can be used to redefine the atomic unit of a
@@ -26,39 +76,29 @@
     The project aims to integrate these paradigms into a new framework of semantic-based protocols,
     transcending the traditional bit-level communication model.
 
-- id: quantum-networks
-  title: Quantum Computing and Networks
-  url: projects/quantum-networks.html
-  # image: images/QIN_Year.png
-  blurb: >-
-    Where quantum algorithms genuinely help networked systems; quantum machine learning,
-    quantum-inspired optimization, and quantum-aware protocol and architecture design.
-  description: |
-    This project investigates two complementary paths toward quantum-enabled networking:
-    (1) applying quantum and quantum-inspired methods to optimize complex,
-    distributed communication networks, and (2) developing scalable quantum-network architectures and protocols.
-    The goal is to enable efficient, privacy-preserving collaboration across multiple network domains,
-    with solutions that is compatible with today’s classical systems while preparing for emerging quantum technologies.
-
-- id: llm-networks
-  title: LLM for Networks
-  url: projects/llm-networks.html
-  image: images/overall_routing_framework.png
-  blurb: >-
-    Making large language models useful to network operations with retrieval over
-    3GPP standards, curriculum design, and LLM-assisted network optimization.
-  description: |
-    under construction.
+    Current threads build on information-bottleneck theory and generative AI. For instance, we
+    extend information-bottleneck training with contrastive learning and adversarial
+    disentanglement for privacy-aware task-oriented communication, design graph-aware token
+    coarsening for efficient transformer-based wireless foundation models, develop
+    topology-preserving joint source–channel coding that keeps the structure a downstream task
+    depends on, and use generative diffusion models as pilot-efficient receivers.
 
 - id: network-optimization-ai
-  title: Network for AI
+  title: Learning-Based Network Optimization
   url: projects/network-optimization-ai.html
   # image: TODO — a figure from the active ML for 6G paper would sit well here.
   blurb: >-
-    Learning and optimization for AI-centric network control.
+    Deep reinforcement learning and active learning for resource sharing, trajectory design,
+    and covert communication in UAV and intelligent-surface networks.
   description: |
-    under construction.
-
+    Many network control problems are sequential and only partially observed, which makes them
+    a natural fit for learning-based optimization. This project develops deep reinforcement
+    learning and active machine learning methods for such problems. For example, we use deep
+    reinforcement learning to share spectrum resources and optimize UAV trajectories across
+    multiple operators, and to design covert communication in UAV networks assisted by
+    intelligent reflecting surfaces. We also study active machine learning for 6G, which reduces
+    the cost of generating, acquiring, and annotating the data that learning-based networks
+    depend on.
 
 - id: network-optimization-nfv
   title: NFV-Enabled Multicast Services
@@ -82,6 +122,5 @@
     known in advance; and dynamic topology design using deep reinforcement learning.
 
     The project is complete. Its learning-based successors are pursued under
-    [AI for Network Optimization](network-optimization-ai.html), and the broader
+    [Learning-Based Network Optimization](network-optimization-ai.html), and the broader
     earlier research history is collected on the [past research](../research.html) page.
-

@@ -12,6 +12,21 @@
 #   semantic-task-oriented, quantum-networks, llm-networks, network-optimization-ai
 #   network-optimization-nfv (past project)
 
+- id: 50
+  title: "Calibrated CSI-Interval-Aware DDQN for Secure Relay Selection in Vehicular IoT Networks"
+  authors: "E. M. Ghourab, O. Alhussein, and D. Mi"
+  venue: "in Proc. IEEE World Forum on Internet of Things (WF-IoT), 2026. Best Paper Award."
+  projects: [network-optimization-ai]
+
+- id: 49
+  title: "Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models"
+  authors: "O. Erak, F. Fang, and O. Alhussein"
+  venue: "CoRR abs/2612.00256, 2026."
+  links:
+    - label: "Download pre-print"
+      url: "https://arxiv.org/abs/2612.00256"
+  projects: [semantic-task-oriented]
+
 - id: 48
   title: "Superpixel-Based QUBO for Scalable Quantum-Enhanced Medical Image Segmentation"
   authors: "M. Chalhoub, M. Chehimi, L. Domingo, O. Alhussein, A. Farouk, and S. Al-Kuwari"
@@ -73,7 +88,7 @@
   links:
     - label: "Download paper"
       url: "https://ieeexplore.ieee.org/document/11478444/"
-  projects: []
+  projects: [semantic-task-oriented]
 
 - id: 41
   title: "Contrastive Learning and Adversarial Disentanglement for Privacy-Aware Task-Oriented Semantic Communication"
@@ -122,7 +137,7 @@
       url: "https://arxiv.org/abs/2506.18419"
     - label: "Code available"
       url: "https://github.com/yuzhiyang123/channel-diffusion"
-  projects: []
+  projects: [semantic-task-oriented]
 
 - id: 36
   title: "Deep Reinforcement Learning for Resource Sharing and UAV Trajectory Optimization in Multi-Operator UAV-Assisted Wireless Networks"
@@ -227,7 +242,7 @@
       url: "https://arxiv.org/abs/2601.01838"
     - label: "Code available"
       url: "https://github.com/HenokDanielbfg/5g-testbed-conference"
-  projects: [network-optimization-ai]
+  projects: [llm-networks]
 
 - id: 25
   title: "Leveraging fine-tuned retrieval-augmented generation with long-context support: for 3GPP standards"

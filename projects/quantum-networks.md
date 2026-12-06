@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Quantum Computing for Networks
+title: Quantum and Quantum-Inspired Learning and Optimization for Networks
 parent: Projects
-nav_order: 2
+nav_order: 1
 project_id: quantum-networks
 ---
 <!-- Google tag (gtag.js) -->
@@ -15,6 +15,6 @@ project_id: quantum-networks
   gtag('config', 'G-E09K8XMPK5');
 </script>
 
-# Quantum Computing for Networks
+# Quantum and Quantum-Inspired Learning and Optimization for Networks
 
 {% include project_page.html %}
