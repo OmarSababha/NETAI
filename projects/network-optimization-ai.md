@@ -1,4 +1,5 @@
 ---
+published: false  # removed from the site 2026-12-06; delete with `git rm` if no longer needed
 layout: default
 title: Learning-Based Network Optimization
 parent: Projects

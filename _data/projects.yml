@@ -83,23 +83,6 @@
     topology-preserving joint source–channel coding that keeps the structure a downstream task
     depends on, and use generative diffusion models as pilot-efficient receivers.
 
-- id: network-optimization-ai
-  title: Learning-Based Network Optimization
-  url: projects/network-optimization-ai.html
-  # image: TODO — a figure from the active ML for 6G paper would sit well here.
-  blurb: >-
-    Deep reinforcement learning and active learning for resource sharing, trajectory design,
-    and covert communication in UAV and intelligent-surface networks.
-  description: |
-    Many network control problems are sequential and only partially observed, which makes them
-    a natural fit for learning-based optimization. This project develops deep reinforcement
-    learning and active machine learning methods for such problems. For example, we use deep
-    reinforcement learning to share spectrum resources and optimize UAV trajectories across
-    multiple operators, and to design covert communication in UAV networks assisted by
-    intelligent reflecting surfaces. We also study active machine learning for 6G, which reduces
-    the cost of generating, acquiring, and annotating the data that learning-based networks
-    depend on.
-
 - id: network-optimization-nfv
   title: NFV-Enabled Multicast Services
   status: past
@@ -121,6 +104,5 @@
     NFV-enabled multicast services; robust online orchestration when demand is not
     known in advance; and dynamic topology design using deep reinforcement learning.
 
-    The project is complete. Its learning-based successors are pursued under
-    [Learning-Based Network Optimization](network-optimization-ai.html), and the broader
-    earlier research history is collected on the [past research](../research.html) page.
+    The project is complete. The broader earlier research history is collected on the
+    [past research](../research.html) page.

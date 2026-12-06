@@ -33,7 +33,6 @@ nav_order: 1
 - Quantum and quantum-inspired learning and optimization for networks
 - Agentic and multi-agent AI for network operation
 - Semantic and goal-oriented communication
-- Learning-based network optimization
 
 ## Current Projects
 

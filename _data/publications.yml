@@ -9,14 +9,14 @@
 #   projects - list of project ids from _data/projects.yml; omit or leave empty if none apply
 #
 # Valid project ids:
-#   semantic-task-oriented, quantum-networks, llm-networks, network-optimization-ai
+#   semantic-task-oriented, quantum-networks, llm-networks
 #   network-optimization-nfv (past project)
 
 - id: 63
   title: "Calibrated CSI-Interval-Aware DDQN for Secure Relay Selection in Vehicular IoT Networks"
   authors: "E. M. Ghourab, O. Alhussein, and D. Mi"
   venue: "in Proc. IEEE World Forum on Internet of Things (WF-IoT), 2026. Best Paper Award."
-  projects: [network-optimization-ai]
+  projects: []
 
 - id: 62
   title: "Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models"
@@ -49,7 +49,7 @@
   title: "Predictive MTD-DDQN for Physical-Layer Security in Cooperative Vehicular Networks under Outdated CSI"
   authors: "E. M. Ghourab, S. Naser, O. Alhussein, D. Mi, M. Al-Qutayri, and S. Muhaidat"
   venue: "IEEE Transactions on Vehicular Technology, 2026."
-  projects: [network-optimization-ai]
+  projects: []
 
 # Hidden 2026-12-06 at Omar's request (not for the current applications). To restore: uncomment and renumber.
 # - id: 0
@@ -177,7 +177,7 @@
   links:
     - label: "Download paper"
       url: "https://doi.org/10.1109/JSAC.2025.3642218"
-  projects: [network-optimization-ai]
+  projects: []
 
 - id: 46
   title: "Generative Diffusion Receivers: Achieving Pilot-Efficient MIMO-OFDM Communications"
@@ -197,7 +197,7 @@
   links:
     - label: "Download paper"
       url: "https://doi.org/10.1109/TVT.2026.3679329"
-  projects: [network-optimization-ai]
+  projects: []
 
 - id: 44
   title: "Achieving Pilot-Efficient MIMO-OFDM Receiver by Generative Diffusion Models"
@@ -209,7 +209,7 @@
   title: "Deep Reinforcement Learning for Covert Capacity Optimization in XR-Enabled Multi-Relay Networks"
   authors: "E. M. Ghourab, O. Alhussein, D. Mi, and S. Muhaidat"
   venue: "in Proc. IEEE VTC, 2025."
-  projects: [network-optimization-ai]
+  projects: []
 
 - id: 42
   title: "Balancing Subjectivity and Objectivity in Network Selection: A Decision-Making Framework Towards Digital Twins"
@@ -332,7 +332,7 @@
       url: "https://arxiv.org/abs/2406.03630"
     - label: "Code available"
       url: "https://github.com/OmarSababha/active_ML"
-  projects: [network-optimization-ai]
+  projects: [llm-networks]
 
 - id: 28
   title: "Large language model-driven curriculum design for mobile networks"

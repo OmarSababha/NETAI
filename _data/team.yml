@@ -42,7 +42,7 @@
       url: "https://www.researchgate.net/profile/Omar_Alhussein"
     - label: "KU Profile"
       url: "https://www.ku.ac.ae/college-people/omar-alhussein"
-  projects: [semantic-task-oriented, quantum-networks, llm-networks, network-optimization-ai, network-optimization-nfv]
+  projects: [semantic-task-oriented, quantum-networks, llm-networks, network-optimization-nfv]
 
 - name: "Dr. Essra Ghourab"
   group: postdoc
@@ -56,7 +56,7 @@
   role: "PhD Student, MSc from Jordan University of Science and Technology"
   photo: "images/people/humanicon.jpg"
   working_on: "Multiagent-based network optimization"
-  projects: [network-optimization-ai]
+  projects: [llm-networks]
 
 - name: "MohammadNour Ebdah"
   group: phd
@@ -101,7 +101,7 @@
   role: "Research Assistant, BSc from Khalifa University, UAE"
   photo: "images/people/henok.jpg"
   working_on: "Open-source NWDAF and AI-native network intelligence on a 5G testbed"
-  projects: [llm-networks, network-optimization-ai]
+  projects: [llm-networks]
 
 - name: "Ismail Lotfi"
   group: past
