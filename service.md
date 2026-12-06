@@ -16,19 +16,19 @@ has_children: true
 
 # Teaching
 
-1. **CCEN 749: Convex Optimization and Reinforcement Learning**  
-   *Fall 2026*  
+1. **CCEN 745: Convex Optimization and Reinforcement Learning**  
+   *[Fall 2026](files/teaching/CCEN745_Convex_Optimization_and_RL_Syllabus.pdf)*  
    Graduate course split between convex optimization fundamentals and theory, and deep reinforcement learning.
 
-2. **COSC xxx: Data Science and Generative AI**  
+2. **COSC 621: Data Science and Generative AI**  
    *Fall 2026*  
    MSc course providing introduction to data science and generative AI.
 
-3. **[COSC 794/402: Quantum Machine Learning](quantum-machine-learning.html)**  
-   *Spring 2025*  
+3. **COSC 794/402: Quantum Machine Learning**  
+   *[Spring 2025](quantum-machine-learning.html), [Spring 2027](files/teaching/COSC402_QML_Syllabus_Spring2027.pdf)*  
    Graduate and undergraduate courses exploring the intersection of quantum computing and machine learning.
 
-4. **CCEN 365: Computer Networks**  
+4. **CCEN 356: Computer Networks**  
    *Fall 2023, Spring 2024*  
    Undergraduate course covering networking fundamentals and protocols.
 
